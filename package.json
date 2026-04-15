@@ -1,0 +1,17 @@
+{
+  "name": "hiddenbuild",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "contracts"
+  ],
+  "scripts": {
+    "dev:frontend": "npm --workspace frontend run dev",
+    "build:frontend": "npm --workspace frontend run build",
+    "lint:frontend": "npm --workspace frontend run lint",
+    "test:frontend": "npm --workspace frontend run test",
+    "compile:contracts": "npm --workspace contracts run compile",
+    "test:contracts": "npm --workspace contracts run test",
+    "deploy:contracts": "npm --workspace contracts run deploy:sepolia"
+  }
+}
